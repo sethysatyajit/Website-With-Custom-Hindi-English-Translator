@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Hindi-English Translator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-language"></i>
+                <h1 id="siteTitle">Custom Hindi-English Translator</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" id="navHome"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#" id="navAbout"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="#" id="navContact"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h2 id="heroTitle">Breaking Language Barriers</h2>
+            <p id="heroText">Our custom translation service helps you communicate between Hindi and English instantly. We make it easy to connect with people across language barriers.</p>
+        </section>
+
+        <div class="translate-container">
+            <h3 id="translateTitle">Translate This Page</h3>
+            <div class="language-selector">
+                <select id="languageSelector">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi (हिंदी)</option>
+                </select>
+                <button id="translateBtn">Apply Translation</button>
+            </div>
+            <div class="language-display" id="current_language">Current language: English</div>
+        </div>
+
+        <div class="content">
+            <div class="card">
+                <i class="fas fa-globe-asia"></i>
+                <h3 id="card1Title">Dual Language Support</h3>
+                <p id="card1Text">Seamlessly switch between Hindi and English with our custom translation technology. Connect with users in their preferred language.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-bolt"></i>
+                <h3 id="card2Title">Instant Translation</h3>
+                <p id="card2Text">Get accurate translations in real-time without page refresh. Our custom solution ensures high-quality results every time.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3 id="card3Title">Mobile Friendly</h3>
+                <p id="card3Text">Our translation system works perfectly on all devices - from desktop computers to smartphones and tablets.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Custom Hindi-English Translator. All rights reserved.</p>
+            <p><a href="https://github.com/sethysatyajit" target="_blank">Satyajit Sethy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
